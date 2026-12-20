@@ -8,30 +8,12 @@ rules:
   - kubewg.net
   resources:
   - deployments
-  verbs:
-  - create
-  - delete
-  - get
-  - list
-  - patch
-  - update
-  - watch
-- apiGroups:
-  - kubewg.net
-  resources:
   - networkpolicies
-  verbs:
-  - create
-  - delete
-  - get
-  - list
-  - patch
-  - update
-  - watch
-- apiGroups:
-  - kubewg.net
-  resources:
   - networks
+  - peers
+  - routers
+  - secrets
+  - services
   verbs:
   - create
   - delete
@@ -44,89 +26,17 @@ rules:
   - kubewg.net
   resources:
   - networks/finalizers
-  verbs:
-  - update
-- apiGroups:
-  - kubewg.net
-  resources:
-  - networks/status
-  verbs:
-  - get
-  - patch
-  - update
-- apiGroups:
-  - kubewg.net
-  resources:
-  - peers
-  verbs:
-  - create
-  - delete
-  - get
-  - list
-  - patch
-  - update
-  - watch
-- apiGroups:
-  - kubewg.net
-  resources:
   - peers/finalizers
-  verbs:
-  - update
-- apiGroups:
-  - kubewg.net
-  resources:
-  - peers/status
-  verbs:
-  - get
-  - patch
-  - update
-- apiGroups:
-  - kubewg.net
-  resources:
-  - routers
-  verbs:
-  - create
-  - delete
-  - get
-  - list
-  - patch
-  - update
-  - watch
-- apiGroups:
-  - kubewg.net
-  resources:
   - routers/finalizers
   verbs:
   - update
 - apiGroups:
   - kubewg.net
   resources:
+  - networks/status
+  - peers/status
   - routers/status
   verbs:
   - get
   - patch
   - update
-- apiGroups:
-  - kubewg.net
-  resources:
-  - secrets
-  verbs:
-  - create
-  - delete
-  - get
-  - list
-  - patch
-  - update
-  - watch
-- apiGroups:
-  - kubewg.net
-  resources:
-  - services
-  verbs:
-  - create
-  - delete
-  - get
-  - list
-  - patch
-  - update
-  - watch
